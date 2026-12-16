@@ -1280,6 +1280,16 @@ metrics:
   ## @param metrics.enabled Whether or not to create a standalone Airflow exporter to expose Airflow metrics
   ##
   enabled: false
+  ## MoEngage patch (DP-2447): the exporter's own ServiceAccount, so EKS Pod Identity can give it its own role.
+  ## Upstream 15.0.4 has no serviceAccountName on the exporter, so it always ran as `default`.
+  ## @param metrics.serviceAccount.create Create the exporter ServiceAccount (needs metrics.serviceAccount.name)
+  ## @param metrics.serviceAccount.name ServiceAccount the exporter runs as; empty keeps the upstream behaviour (`default`)
+  ## @param metrics.serviceAccount.automountServiceAccountToken Mount a Kubernetes API token (the exporter does not use the API)
+  ##
+  serviceAccount:
+    create: false
+    name: ""
+    automountServiceAccountToken: false
   ## Bitnami Airflow exporter image
   ## ref: https://hub.docker.com/r/bitnami/airflow-exporter/tags/
   ## @param metrics.image.registry [default: REGISTRY_NAME] Airflow exporter image registry

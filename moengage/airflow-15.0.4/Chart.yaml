@@ -1,4 +1,5 @@
 annotations:
+  moengage.com/patch: "DP-2447: metrics.serviceAccount (exporter ServiceAccount). Published as oci://612427630422.dkr.ecr.us-east-1.amazonaws.com/airflow-public/moe/airflow:15.0.4"
   category: WorkFlow
   images: |
     - name: airflow-exporter
