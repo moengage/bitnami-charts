@@ -1,0 +1,12 @@
+dependencies:
+- name: redis
+  repository: oci://registry-1.docker.io/bitnamicharts
+  version: 18.2.0
+- name: postgresql
+  repository: oci://registry-1.docker.io/bitnamicharts
+  version: 12.12.10
+- name: common
+  repository: oci://registry-1.docker.io/bitnamicharts
+  version: 2.13.3
+digest: sha256:f401d0a798a8d3b041f331dea2c6f7ae5a11bb8b5415aaa3eb528d757cf46192
+generated: "2023-11-03T12:33:10.941526+05:30"
